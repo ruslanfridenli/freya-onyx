@@ -24,3 +24,4 @@
 - patch 23 — freya onyx — splitwise local
 - patch 24 — freya onyx — splitwise local
 - patch 25 — freya onyx — splitwise local
+- patch 26 — freya onyx — splitwise local
