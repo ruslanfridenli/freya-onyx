@@ -4,3 +4,4 @@
 - patch 3 — freya onyx — splitwise local
 - patch 4 — freya onyx — splitwise local
 - patch 5 — freya onyx — splitwise local
+- patch 6 — freya onyx — splitwise local
