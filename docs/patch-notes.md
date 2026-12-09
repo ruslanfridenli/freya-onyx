@@ -52,3 +52,4 @@
 - patch 51 — freya onyx — splitwise local
 - patch 52 — freya onyx — splitwise local
 - patch 53 — freya onyx — splitwise local
+- patch 54 — freya onyx — splitwise local
