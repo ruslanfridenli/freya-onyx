@@ -38,3 +38,4 @@
 - patch 37 — freya onyx — splitwise local
 - patch 38 — freya onyx — splitwise local
 - patch 39 — freya onyx — splitwise local
+- patch 40 — freya onyx — splitwise local
