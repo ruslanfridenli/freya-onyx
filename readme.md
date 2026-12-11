@@ -1,6 +1,6 @@
-# Freya Onyx — Splitwise Local
+# freya onyx — splitwise local
 
-A local-first expense splitter built with Vue 3: shared expenses, per-person balances, greedy settle-up suggestions and browser persistence. No account, no server.
+a local-first expense splitter built with vue 3: shared expenses, per-person balances, greedy settle-up suggestions and browser persistence. no account, no server.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A local-first expense splitter built with Vue 3: shared expenses, per-person bal
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20vue%203-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/freya-onyx/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/freya-onyx/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A local-first expense splitter built with Vue 3: shared expenses, per-person bal
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Vue 3 composition-free reactive app
-- Shared expense tracking with split logic
-- Automatic settle-up transfer suggestions
-- Per-person balance table
-- localStorage persistence
-- English/German interface
+- vue 3 composition-free reactive app
+- shared expense tracking with split logic
+- automatic settle-up transfer suggestions
+- per-person balance table
+- localstorage persistence
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/freya-onyx.git
@@ -40,26 +40,26 @@ cd freya-onyx
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Freya Onyx — Splitwise Local
+### freya onyx — splitwise local
 
-Ein local-first Kosten-Splitter mit Vue 3: geteilte Ausgaben, Salden pro Person, automatisierte Abrechnungsvorschläge und Speicherung im Browser. Kein Account, kein Server.
+ein local-first kosten-splitter mit vue 3: geteilte ausgaben, salden pro person, automatisierte abrechnungsvorschläge und speicherung im browser. kein account, kein server.
 
-### Funktionen
+### funktionen
 
-- Reaktive Vue-3-App
-- Geteilte Ausgaben mit Split-Logik
-- Automatische Abrechnungsvorschläge
-- Salden-Tabelle pro Person
-- localStorage-Persistenz
-- Englische/deutsche Oberfläche
+- reaktive vue-3-app
+- geteilte ausgaben mit split-logik
+- automatische abrechnungsvorschläge
+- salden-tabelle pro person
+- localstorage-persistenz
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/freya-onyx.git
@@ -67,18 +67,14 @@ cd freya-onyx
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
